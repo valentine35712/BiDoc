@@ -1,0 +1,29 @@
+name: Django tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Ubuntu runtime
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3.12-venv libtesseract5 libxcb1 libgl1 libglib2.0-0t64 ca-certificates
+      - name: Install locked Python packages
+        run: |
+          /usr/bin/python3.12 -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+          .venv/bin/python -m pip check
+      - name: Prepare local OCR and database
+        run: |
+          .venv/bin/python manage.py setup_ocr
+          .venv/bin/python manage.py setup_local
+      - name: Check migrations and run tests
+        run: |
+          .venv/bin/python manage.py makemigrations --check --dry-run
+          .venv/bin/python manage.py test --noinput
