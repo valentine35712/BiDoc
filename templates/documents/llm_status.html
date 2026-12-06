@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %}Hosted assistance · BiDoc{% endblock %}
+{% block content %}
+<div class="assistance-page">
+  <div class="assistance-heading">
+    <span class="assistance-symbol" aria-hidden="true">{% include 'components/icon.html' with name='sparkles' only %}</span>
+    <div><p class="eyebrow">Optional assistance</p><h1>Hosted assistance</h1><p>Suggestions for suppliers, dates and totals.</p></div>
+  </div>
+
+  <section class="assistance-connection" aria-labelledby="connection-heading">
+    <div class="assistance-status">
+      {% include 'components/icon.html' with name='plug' only %}
+      <div><h2 id="connection-heading">{% if profile %}Configured for your account{% else %}Not enabled for your account{% endif %}</h2><p>{% if profile %}Choose a document to request suggestions.{% else %}Local OCR and financial review are available.{% endif %}</p></div>
+      <span class="connection-badge {% if profile %}configured{% endif %}">{% if profile %}{% include 'components/icon.html' with name='check' only %}Configured{% else %}Off{% endif %}</span>
+    </div>
+    {% if profile %}
+    <dl class="connection-details">
+      <dt>Provider</dt><dd>{{ profile.provider|title }}</dd>
+      <dt>Model</dt><dd>{{ profile.model }}</dd>
+      <dt>Destination</dt><dd>{{ profile.destination }}</dd>
+    </dl>
+    {% endif %}
+    <div class="assistance-actions">
+      <p>{% if profile %}You confirm the text, destination and possible charges before each request.{% else %}To enable assistance, follow the setup below on this computer.{% endif %}</p>
+      <a class="primary-button" href="{% url 'documents:list' %}">Open documents {% include 'components/icon.html' with name='arrow-right' only %}</a>
+    </div>
+  </section>
+
+  <ul class="assistance-facts" aria-label="How assistance works">
+    <li>{% include 'components/icon.html' with name='file' only %}<div><strong>OCR text only</strong><p>Original files and saved corrections stay local.</p></div></li>
+    <li>{% include 'components/icon.html' with name='user' only %}<div><strong>You choose each request</strong><p>Nothing is sent automatically.</p></div></li>
+    <li>{% include 'components/icon.html' with name='check' only %}<div><strong>Review every suggestion</strong><p>Cannot recover words missed by OCR.</p></div></li>
+  </ul>
+
+  {% if profile %}
+  <details class="assistance-disclosure">
+    <summary>{% include 'components/icon.html' with name='clock' only %}<span>Connection test</span><span class="connection-badge">{% if diagnostic.contract_validated %}Passed{% elif diagnostic %}Not confirmed{% else %}No live test{% endif %}</span>{% include 'components/icon.html' with name='chevron-down' only %}</summary>
+    <div class="assistance-disclosure-content">
+      {% if diagnostic %}<p>{{ diagnostic.tested_at }} · {{ diagnostic.outcome }}</p><p>{% if diagnostic.contract_validated %}Fictional extraction passed the local evidence/value contract.{% else %}The extraction contract was not confirmed.{% endif %}</p>{% if diagnostic.usage %}<p>Reported token usage: {{ diagnostic.usage }}</p>{% endif %}{% else %}<p>No live test for this configuration has been recorded. Configuration and fixture tests do not confirm live provider compatibility.</p>{% endif %}
+    </div>
+  </details>
+  {% endif %}
+
+  <details class="assistance-disclosure" id="assistance-setup">
+    <summary>{% include 'components/icon.html' with name='settings' only %}<span>Set up on this computer</span>{% include 'components/icon.html' with name='chevron-down' only %}</summary>
+    <div class="assistance-disclosure-content">
+      <ol class="assistance-setup-steps">
+        <li><strong>Configure this account</strong><code class="assistance-command">.venv/bin/python manage.py configure_llm --account YOUR_USERNAME</code><p>Supports Anthropic. The key is entered privately and stored in private server files. Setup makes no provider request. Credentials are restricted to the configured account.</p></li>
+        <li><strong>Optionally test the connection</strong><code class="assistance-command">.venv/bin/python manage.py test_llm --confirm-provider-charge</code><p>This explicitly authorises one fictional extraction test that may be billed. Review provider spending and retention settings before real use.</p></li>
+        <li><strong>Disable new requests</strong><code class="assistance-command">.venv/bin/python manage.py configure_llm --disable</code><p>Disabling or cancelling cannot recall text already sent or charges already incurred.</p></li>
+      </ol>
+    </div>
+  </details>
+  <p class="assistance-billing">{% include 'components/icon.html' with name='coins' only %}<span>Provider charges and retention apply. Token limits are not a currency spending cap.</span></p>
+</div>
+{% endblock %}

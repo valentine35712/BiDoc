@@ -1,0 +1,14 @@
+{% if duplicate_cases %}<section class="review-panel" aria-labelledby="duplicates-heading"><h2 id="duplicates-heading">Possible duplicates</h2><p>Compare the sources before deciding. Both records are retained.</p>
+  {% for item in duplicate_cases %}<article class="duplicate-case"><h3><a href="{% url 'documents:detail' item.peer.id %}">{{ item.peer.original_filename }}</a></h3><p>{{ item.basis }} · {{ item.case.get_decision_display }}</p>
+    <p>Other record: date {{ item.comparison.date }} · currency {{ item.comparison.currency }} · total {{ item.comparison.total }}. Compare these with the financial details above.</p>
+    <form method="post" action="{% url 'documents:duplicate-decision' document.id item.case.id %}">{% csrf_token %}{{ item.form.left_version }}{{ item.form.right_version }}{{ item.form.fingerprint }}{% include 'components/review_field.html' with field=item.form.decision only %}{% include 'components/review_field.html' with field=item.form.reason only %}<button type="submit" class="secondary-button" data-review-action>Save duplicate decision</button></form>
+  </article>{% endfor %}
+</section>{% endif %}
+{% if review_state %}<section class="review-panel" aria-labelledby="review-heading">
+  <h2 id="review-heading">{% if review_state.reviewed %}Saved revision reviewed{% else %}Review this saved revision{% endif %}</h2>
+  <p>Approval applies to the saved financial record. It does not certify the original document or change its appearance.</p>
+  {% if review_state.findings %}<h3>Amount discrepancies</h3>{% for finding in review_state.findings %}<article class="finding"><p>Calculated relationship: {{ finding.expected }}. Printed amount: {{ finding.printed }}. The printed value has been kept.</p>{% if finding.acknowledged %}<p class="accepted-finding">Acknowledged for this saved revision.</p>{% else %}<form method="post" action="{% url 'documents:acknowledge' document.id %}">{% csrf_token %}{{ finding.form.version }}{{ finding.form.fingerprint }}{% include 'components/review_field.html' with field=finding.form.reason only %}<button type="submit" class="secondary-button" data-review-action>Acknowledge discrepancy</button></form>{% endif %}</article>{% endfor %}{% endif %}
+  {% if review_state.blockers %}<p>Before review approval:</p><ul class="review-blockers">{% for blocker in review_state.blockers %}<li>{{ blocker }}</li>{% endfor %}</ul>{% endif %}
+  <p class="unsaved-note" data-unsaved-action-note hidden>Save changes first. Other actions apply only to the saved revision.</p>
+  {% if not review_state.reviewed %}<form method="post" action="{% url 'documents:review' document.id %}">{% csrf_token %}<input type="hidden" name="version" value="{{ document.lock_version }}"><button type="submit" class="primary-button" data-review-action {% if review_state.blockers %}disabled data-original-disabled{% endif %}>Mark reviewed</button></form>{% endif %}
+</section>{% endif %}

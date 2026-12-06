@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}Source unavailable · BiDoc{% endblock %}
+{% block content %}<h1>Source unavailable</h1><p>The stored file is missing or has changed. Restore a verified backup or upload the document again.</p><p><a href="{% url 'documents:list' %}">Return to documents</a></p>{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Delete document · BiDoc{% endblock %}
+{% block content %}
+<a class="back-link" href="{% url 'documents:list' %}">{% include 'components/icon.html' with name='arrow-left' only %}All documents</a>
+<section class="delete-confirm-card" aria-labelledby="delete-title">
+  <span class="delete-confirm-icon">{% include 'components/icon.html' with name='trash' only %}</span>
+  <h1 id="delete-title">Delete this document?</h1>
+  <p class="delete-confirm-intro">This is permanent and can’t be undone.</p>
+  <div class="delete-file-summary">{% include 'components/icon.html' with name='file' only %}<div><strong>{{ document.original_filename }}</strong><span class="muted">Uploaded {{ document.created_at|date:"j M Y, H:i" }}</span></div></div>
+  <p>You’ll remove its original file, previews, extracted text, saved drafts and reconstructed PDFs.</p>
+  <p><strong>Shared CSV bundles are removed too.</strong> This includes every retained bundle involving this document, even bundles with other records. Those other documents stay in your workspace.</p>
+  <details class="delete-scope-details"><summary>What happens to copies?</summary><p>Access is revoked immediately. Files are cleared in the background after any running work stops. Downloaded copies, manual backups and provider-held copies remain.</p></details>
+  {% if error %}<div class="form-error" role="alert">{{ error }} <a href="{% url 'documents:delete' document.id %}">Reload confirmation</a></div>{% endif %}
+  <form method="post" action="{% url 'documents:delete' document.id %}" class="delete-confirm-form">
+    {% csrf_token %}{{ delete_form.version }}
+    {{ delete_form.non_field_errors }}
+    {% if delete_form.version.errors %}<div class="form-error">The document version is missing or invalid. Reload confirmation before continuing.</div>{% endif %}
+    <label class="confirmation" for="{{ delete_form.confirm.id_for_label }}">{{ delete_form.confirm }}<span>I understand this permanently deletes this document and its associated files.</span></label>
+    {{ delete_form.confirm.errors }}
+    <div class="delete-confirm-actions"><a class="secondary-button" href="{% url 'documents:list' %}">Keep document</a><button class="danger-button" type="submit">{% include 'components/icon.html' with name='trash' only %}Permanently delete document</button></div>
+  </form>
+</section>
+{% endblock %}

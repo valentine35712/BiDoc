@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Reconstruction needs attention · BiDoc{% endblock %}{% block content %}<p class="eyebrow">Derived working copy</p><h1>Reconstruction needs attention</h1><p class="form-error" role="alert">{{ error }}</p><a class="secondary-button" href="{% url 'documents:detail' document.id %}">Return to saved document</a>{% endblock %}

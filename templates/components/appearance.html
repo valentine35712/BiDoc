@@ -1,0 +1,10 @@
+<details class="appearance-menu" data-appearance-menu hidden>
+  <summary aria-label="Change appearance" title="Change appearance">{% include 'components/icon.html' with name='palette' only %}<span class="appearance-label">Appearance</span></summary>
+  <div class="appearance-popover" role="group" aria-label="Color theme">
+    <p>Make yourself at home</p>
+    <button type="button" data-theme-choice="warm" aria-label="Warm theme" aria-pressed="true"><span class="theme-swatch swatch-warm" aria-hidden="true"></span><span><strong>Warm</strong><small>Cream &amp; forest</small></span>{% include 'components/icon.html' with name='check' only %}</button>
+    <button type="button" data-theme-choice="light" aria-label="Light theme" aria-pressed="false"><span class="theme-swatch swatch-light" aria-hidden="true"></span><span><strong>Light</strong><small>Clean &amp; focused</small></span>{% include 'components/icon.html' with name='check' only %}</button>
+    <button type="button" data-theme-choice="dark" aria-label="Dark theme" aria-pressed="false"><span class="theme-swatch swatch-dark" aria-hidden="true"></span><span><strong>Dark</strong><small>Easy on the eyes</small></span>{% include 'components/icon.html' with name='check' only %}</button>
+  </div>
+</details>
+<span class="appearance-announcement" data-appearance-announcement aria-live="polite"></span>

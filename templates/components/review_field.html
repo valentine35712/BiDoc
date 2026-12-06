@@ -1,0 +1,5 @@
+<div class="field {% if field.widget_type == 'checkbox' %}checkbox-field{% endif %}">
+  {% if field.widget_type == 'checkbox' %}<div>{{ field }}<label for="{{ field.id_for_label }}">{{ field.label }}</label></div>{% else %}<label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{% endif %}
+  {% if field.errors %}<div class="field-error" role="alert">{{ field.errors }}</div>{% endif %}
+  {% if field.help_text %}<p class="field-help">{{ field.help_text }}</p>{% endif %}
+</div>

@@ -1,0 +1,20 @@
+{
+  "model": "tessdata_fast English 4.1.0",
+  "source_url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+  "bytes": 4113088,
+  "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "licence": "Apache-2.0",
+  "licence_url": "https://github.com/tesseract-ocr/tessdata_fast/blob/4.1.0/LICENSE",
+  "adapter": "Tesseract 5 C API, OEM 1, PSM 3, one OCR thread; model loaded locally without config-file output dependency.",
+  "observed_engine": {
+    "package": "libtesseract5",
+    "package_version": "5.3.4-1build5",
+    "version": "5.3.4",
+    "sha256": "0d3b71cd757860c6639918c1b2d9407c8652ee22babc8d5c5f18cc35dde6334b"
+  },
+  "observed_leptonica": {
+    "package": "liblept5",
+    "package_version": "1.82.0-3build4"
+  },
+  "scope": "System native libraries are not vendored. Install Ubuntu libtesseract5, acquire model with setup_ocr, and verify the actual runtime. No hosted calls."
+}

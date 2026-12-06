@@ -1,0 +1,56 @@
+{% load static %}
+<!doctype html>
+<html lang="en" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15382d">
+  <title>{% block title %}BiDoc{% endblock %}</title>
+  <script src="{% static 'appearance.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'bidoc.css' %}">
+  <link rel="stylesheet" href="{% static 'appearance.css' %}">
+  <script src="{% static 'documents.js' %}" defer></script>
+</head>
+<body class="{% if user.is_authenticated %}workspace{% else %}auth-page{% endif %}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% if user.is_authenticated %}
+  <aside id="workspace-navigation" class="workspace-sidebar" aria-label="Workspace navigation" tabindex="-1">
+    <div class="sidebar-heading">
+    <a class="brand" href="{% url 'documents:list' %}" aria-label="BiDoc home"><span class="brand-mark" aria-hidden="true">{% include 'components/icon.html' with name='file' only %}</span>BiDoc<span class="brand-dot" aria-hidden="true">.</span></a>
+    <button class="navigation-close" type="button" data-nav-close aria-label="Close menu" hidden>{% include 'components/icon.html' with name='close' only %}</button>
+    </div>
+    <p class="sidebar-caption">Your paperwork, in order.</p><p class="nav-heading">Your workspace</p>
+    <nav class="document-nav" aria-label="Documents">
+      <a class="nav-link {% if not state_filter %}active{% endif %}" href="{% url 'documents:list' %}" {% if not state_filter %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='files' only %}<span>All documents</span></a>
+      <a class="nav-link {% if state_filter == 'processing' %}active{% endif %}" href="{% url 'documents:list' %}?state=processing" {% if state_filter == 'processing' %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='clock' only %}<span>Processing</span></a>
+      <a class="nav-link {% if state_filter == 'drafts' %}active{% endif %}" href="{% url 'documents:list' %}?state=drafts" {% if state_filter == 'drafts' %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='file' only %}<span>OCR drafts</span></a>
+      <a class="nav-link {% if state_filter == 'attention' %}active{% endif %}" href="{% url 'documents:list' %}?state=attention" {% if state_filter == 'attention' %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='alert' only %}<span>Needs attention</span></a>
+      <a class="nav-link {% if state_filter == 'exports' %}active{% endif %}" href="{% url 'documents:exports' %}" {% if state_filter == 'exports' %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='download' only %}<span>CSV exports</span></a>
+      <a class="nav-link {% if state_filter == 'hosted' %}active{% endif %}" href="{% url 'documents:hosted-status' %}" {% if state_filter == 'hosted' %}aria-current="page"{% endif %}>{% include 'components/icon.html' with name='sparkles' only %}<span>Hosted assistance</span></a>
+    </nav>
+    <div class="sidebar-note">{% include 'components/icon.html' with name='shield' only %}<div><strong>Your own workspace</strong><p>Only your account can access your documents.</p></div></div>
+    <div class="sidebar-bottom"><span class="version-mark">BiDoc</span><span>Made for a clearer record</span></div>
+  </aside>
+  <div class="navigation-backdrop" data-nav-backdrop hidden></div>
+  {% endif %}
+  <div class="page-shell">
+    <header class="site-header">
+      {% if user.is_authenticated %}
+      <div class="header-start">
+        <button class="navigation-toggle" type="button" data-nav-toggle aria-controls="workspace-navigation" aria-expanded="false" hidden>{% include 'components/icon.html' with name='menu' only %}<span>Menu</span></button>
+        <a class="brand mobile-brand" href="{% url 'documents:list' %}" aria-label="BiDoc home">BiDoc<span class="brand-dot" aria-hidden="true">.</span></a>
+        <div class="header-location"><span class="header-workspace">Workspace</span><span class="breadcrumb-divider" aria-hidden="true">/</span><a href="{% url 'documents:list' %}">Documents</a></div>
+      </div>
+      <div class="header-tools">{% include 'components/appearance.html' %}
+      <details class="account-menu"><summary><span class="avatar" aria-hidden="true">{{ user.username|first|upper }}</span><span class="account-name">{{ user.username }}</span>{% include 'components/icon.html' with name='chevron-down' only %}</summary><div class="account-popover"><span class="muted">Signed in as <strong>{{ user.username }}</strong></span><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button type="submit">{% include 'components/icon.html' with name='log-out' only %}Sign out</button></form></div></details></div>
+      {% else %}
+      <a class="brand" href="{% url 'login' %}" aria-label="BiDoc home"><span class="brand-mark" aria-hidden="true">{% include 'components/icon.html' with name='file' only %}</span>BiDoc<span class="brand-dot" aria-hidden="true">.</span></a>
+      <nav class="auth-nav" aria-label="Account">{% include 'components/appearance.html' %}<a href="{% url 'login' %}">Sign in</a><a class="secondary-button" href="{% url 'signup' %}">Create account {% include 'components/icon.html' with name='arrow-right' only %}</a></nav>
+      {% endif %}
+    </header>
+    <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+    <footer class="site-footer"><span>BiDoc · Invoices &amp; receipts, clearly.</span><span>{% include 'components/icon.html' with name='shield' only %} Private to your account</span></footer>
+  </div>
+</body>
+</html>
+

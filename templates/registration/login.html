@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Sign in · BiDoc{% endblock %}
+{% block content %}
+<div class="login-layout">
+  {% include 'registration/intro.html' %}
+  <section class="login-card" aria-labelledby="login-heading">
+    <div class="card-icon">{% include 'components/icon.html' with name='files' only %}</div>
+    <p class="eyebrow">Welcome back</p><h2 id="login-heading">Sign in to BiDoc</h2><p class="muted">Your documents, right where you left them.</p>
+    <form method="post">
+      {% csrf_token %}
+      {% if form.errors %}<div class="form-error" role="alert">Sign-in failed. {% if form.non_field_errors %}{{ form.non_field_errors }}{% else %}Check your username and password and try again.{% endif %}</div>{% endif %}
+      <div class="field"><label for="{{ form.username.id_for_label }}">Username</label>{{ form.username }}</div>
+      <div class="field"><label for="{{ form.password.id_for_label }}">Password</label><div class="password-field">{{ form.password }}<button class="password-toggle" type="button" data-password-target="{{ form.password.id_for_label }}" aria-label="Show password" aria-pressed="false">{% include 'components/icon.html' with name='eye' only %}</button></div></div>
+      <input type="hidden" name="next" value="{{ next }}">
+      <button class="primary-button" type="submit">Sign in {% include 'components/icon.html' with name='arrow-right' only %}</button>
+    </form>
+    <p class="account-switch">New to BiDoc? <a href="{% url 'signup' %}">Create an account</a></p>
+    <p class="account-help">Having trouble signing in? Contact the person who manages this workspace.</p>
+  </section>
+</div>
+{% endblock %}
+

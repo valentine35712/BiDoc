@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}CSV exports · BiDoc{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">Reviewed records</p><h1>CSV exports</h1><p>Download a captured copy of your checked financial data.</p></div><a class="secondary-button" href="{% url 'documents:list' %}">{% include 'components/icon.html' with name='files' only %}Select documents</a></div>
+<p class="availability-note">Select documents in your collection, open the preview and confirm the capture. Each bundle includes records, complete line items, a manifest and a Calc import guide. Your original receipts remain unchanged.</p>
+<ul class="export-list">
+{% for run in page_obj %}<li class="export-card"><div><h2><a href="{% url 'documents:export-detail' run.id %}">Captured {{ run.captured_at|date:'j M Y, H:i' }}</a></h2><p>{{ run.snapshot.entries|length }} records · {{ run.get_status_display }}</p></div>{% if run.status == 'COMPLETE' %}<a class="secondary-button" href="{% url 'documents:export-download' run.id %}">{% include 'components/icon.html' with name='download' only %}Download CSV bundle</a>{% else %}<a href="{% url 'documents:export-detail' run.id %}">View status</a>{% endif %}</li>{% empty %}<li class="empty-state"><h2>No captured exports yet</h2><p>Review a saved record, then select it in your documents collection.</p></li>{% endfor %}
+</ul>
+{% if page_obj.has_other_pages %}<nav class="pagination" aria-label="Export pages">{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}<span>Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Next</a>{% endif %}</nav>{% endif %}
+{% endblock %}

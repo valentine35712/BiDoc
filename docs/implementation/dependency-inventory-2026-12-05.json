@@ -1,0 +1,884 @@
+{
+  "recorded_at": "2026-12-05T06:40:14.404031+00:00",
+  "scope": "Installed, hash-locked Python runtime notice inventory; native/model/font and evaluation source notices retained separately.",
+  "requirements_sha256": "0e33132002bb42ab7d41b860c9b8332f06a483b268f8ca889bfed95c10be6a1c",
+  "package_count": 16,
+  "notice_members": 86,
+  "previously_retained_same_bytes": 62,
+  "additional_notice_members": 24,
+  "packages": [
+    {
+      "name": "Django",
+      "version": "5.2.19",
+      "locked_wheel_sha256": "5965d974a5218a2b68a11dd1276434707f23886525c23f0598eccedaf4f4ca00",
+      "declared_license_expression": "BSD-3-Clause",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "django-5.2.19.dist-info/licenses/AUTHORS",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django-5.2.19.dist-info/licenses/AUTHORS",
+          "sha256": "cd00119a418a78ef201aae1fbda4747658568a264bb145ebc1deb41521212629",
+          "bytes": 43981,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django-5.2.19.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django-5.2.19.dist-info/licenses/LICENSE",
+          "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669",
+          "bytes": 1552,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "django-5.2.19.dist-info/licenses/LICENSE.python",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django-5.2.19.dist-info/licenses/LICENSE.python",
+          "sha256": "765e2b1e339fef8d3e9f12892e7e072a8be309996a0be43ffc5796398ec4e7d4",
+          "bytes": 14256,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "django/contrib/admin/static/admin/css/vendor/select2/LICENSE-SELECT2.md",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/admin/static/admin/css/vendor/select2/LICENSE-SELECT2.md",
+          "sha256": "4ee0cbc51370afde358652a0f977972053729ed578b6a42f5e2a037d114f0b39",
+          "bytes": 1124,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/admin/static/admin/img/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/admin/static/admin/img/LICENSE",
+          "sha256": "d114faff3488c16c319b3235dc41f90239d3d63d9853733033d8f7535f5c0004",
+          "bytes": 1081,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/admin/static/admin/js/vendor/jquery/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/admin/static/admin/js/vendor/jquery/LICENSE.txt",
+          "sha256": "d4db9ebe6f29f5168eac45ad713f055623ac5d0dcd5ba92da23d650ae012020d",
+          "bytes": 1097,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/admin/static/admin/js/vendor/select2/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/admin/static/admin/js/vendor/select2/LICENSE.md",
+          "sha256": "4ee0cbc51370afde358652a0f977972053729ed578b6a42f5e2a037d114f0b39",
+          "bytes": 1124,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/admin/static/admin/js/vendor/xregexp/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/admin/static/admin/js/vendor/xregexp/LICENSE.txt",
+          "sha256": "73af2949bff9296cb0f816c3be19a4da4e95adc94c1f924796e8bad3f03f2f29",
+          "bytes": 1106,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/gis/gdal/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/gis/gdal/LICENSE",
+          "sha256": "570a045a8372b6cd6a00e30ebafe8e3e8dfc0a7fe3d4ef2cc5f16d419eb63aeb",
+          "bytes": 1526,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/contrib/gis/geos/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/contrib/gis/geos/LICENSE",
+          "sha256": "08bf24b7551238ae325295245425b1caeb9ad0f42f9e2d303c7b353502632045",
+          "bytes": 1530,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "django/dispatch/license.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/django/django/dispatch/license.txt",
+          "sha256": "54004c4b606964ebc163af16d04607c16e428f8a78a026fecb53f70c09f4a94f",
+          "bytes": 1743,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        }
+      ]
+    },
+    {
+      "name": "asgiref",
+      "version": "3.13.0",
+      "locked_wheel_sha256": "f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d",
+      "declared_license_expression": null,
+      "declared_license": "BSD-3-Clause",
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "asgiref-3.13.0.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/asgiref/asgiref-3.13.0.dist-info/licenses/LICENSE",
+          "sha256": "b846415d1b514e9c1dff14a22deb906d794bc546ca6129f950a18cd091e2a669",
+          "bytes": 1552,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "sqlparse",
+      "version": "0.6.1",
+      "locked_wheel_sha256": "3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f",
+      "declared_license_expression": null,
+      "declared_license": null,
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "sqlparse-0.6.1.dist-info/licenses/AUTHORS",
+          "retained": "docs/licenses/runtime-2026-12-05/sqlparse/sqlparse-0.6.1.dist-info/licenses/AUTHORS",
+          "sha256": "fee330a5b516ad49a8453b0ea6813c89cb8ec4e0f34007946f6efabd0271e399",
+          "bytes": 3648,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "sqlparse-0.6.1.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/sqlparse/sqlparse-0.6.1.dist-info/licenses/LICENSE",
+          "sha256": "c1938235b80d39e93138eae89edc3af67e18ecbc40d266529fa57b2dce426310",
+          "bytes": 1537,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "waitress",
+      "version": "3.0.2",
+      "locked_wheel_sha256": "c56d67fd6e87c2ee598b76abdd4e96cfad1f24cacdea5078d382b1f9d7b5ed2e",
+      "declared_license_expression": null,
+      "declared_license": "ZPL 2.1",
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: Zope Public License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "waitress-3.0.2.dist-info/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/waitress/waitress-3.0.2.dist-info/LICENSE.txt",
+          "sha256": "3e671db11df687516cc1db5b3d65e4aa383eaca3c20cea3faf53a0f7335d0a3c",
+          "bytes": 2070,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "whitenoise",
+      "version": "6.12.0",
+      "locked_wheel_sha256": "fc5e8c572e33ebf24795b47b6a7da8da3c00cff2349f5b04c02f28d0cc5a3cc2",
+      "declared_license_expression": "MIT",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "whitenoise-6.12.0.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/whitenoise/whitenoise-6.12.0.dist-info/licenses/LICENSE",
+          "sha256": "ebfd469b4fb6b5adada547747e1e8da725ecf20595d54aced043275d4f4a3600",
+          "bytes": 1078,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "Pillow",
+      "version": "13.0.0",
+      "locked_wheel_sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+      "declared_license_expression": "MIT-CMU",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "pillow-13.0.0.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/pillow/pillow-13.0.0.dist-info/licenses/LICENSE",
+          "sha256": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce",
+          "bytes": 70307,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "pypdfium2",
+      "version": "5.15.2",
+      "locked_wheel_sha256": "dc31aea5b0fb9fefc9b537a65f4113980b2c40798445736a7e6565bc85161e37",
+      "declared_license_expression": null,
+      "declared_license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+          "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+          "bytes": 11360,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/abseil.txt",
+          "sha256": "3ab0ee0d54e7b043f8713da57dc7f716bb348b298ce17f7094b70cb5172c6f81",
+          "bytes": 33,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/agg23.txt",
+          "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+          "bytes": 725,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+          "sha256": "e6e818a28a6f1889a0f9510929f832887d027ff8c28e9a6e835c591576859d80",
+          "bytes": 3795,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/catapult.txt",
+          "sha256": "f0df289ba9d03d857ad1c2f5918861376b1510b71588ffc60eff5c7a7bfedb09",
+          "bytes": 1483,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/cpu_features.txt",
+          "sha256": "7f980508916771e6bd20c2fbae4ac90bc22a5bec844414c4e0972d539c8a5e82",
+          "bytes": 1552,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/android/libunwind.txt",
+          "sha256": "8e0ce4a528f6d0a47e249128df35d432ef862995347f81788d721f813fbf66f4",
+          "bytes": 5361,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+          "sha256": "b3eeac3d6760b1d49f0f9de1f1004015453d3c5e9671b9ca5b307f2d22cf8bc5",
+          "bytes": 35867,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+          "sha256": "dc2acb202527597ebe9f292d695bd484018193a7dffa39e7648950649ff4fbe6",
+          "bytes": 916,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+          "bytes": 1338,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/fast_float.txt",
+          "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+          "bytes": 1079,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/freetype.txt",
+          "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8",
+          "bytes": 6741,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/harfbuzz.txt",
+          "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+          "bytes": 1971,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/highway.txt",
+          "sha256": "a4e3fb11044d78e2a9464e6dd9357834fe35a6ded21157f73a8c370207629630",
+          "bytes": 32,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/icu.txt",
+          "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee",
+          "bytes": 25185,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/lcms.txt",
+          "sha256": "5132b7530ae5acab7058634da86470d3d38bb01d70c2b67ba10c96bc62ced1af",
+          "bytes": 1354,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+          "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+          "bytes": 12799,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+          "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+          "bytes": 5620,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libopenjpeg.txt",
+          "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+          "bytes": 1794,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libpng.txt",
+          "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b",
+          "bytes": 5345,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/libtiff.txt",
+          "sha256": "92b72ba97e6c2749c2a94bc0ef646b47080217f1e772a482b33cf5a5f98a6506",
+          "bytes": 1139,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+          "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+          "bytes": 1084,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+          "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+          "bytes": 1506,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+          "sha256": "b870108ec5e7790e9f9919064f1b9421d62d5f9b0e6c230c6adf7ea2da62e97b",
+          "bytes": 6196,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+          "sha256": "18f922f766364a25a6327e7b1b8287d7c36cf8bbea80767d014fb453e2fe4a50",
+          "bytes": 1177,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/pdfium.txt",
+          "sha256": "6aed20af4e54f0213331890ca677eb4a2dcd199ad1f8c8bd35e878e0c91a0233",
+          "bytes": 1568,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/simdutf.txt",
+          "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f",
+          "bytes": 1059,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+          "sha256": "32759d1397d8f7b9e15ece146e4038b22b90e93b4935b5a840bcef4d2ba5ea55",
+          "bytes": 3367,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+          "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10",
+          "bytes": 250,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+          "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d",
+          "bytes": 1158,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+          "sha256": "450ebb9e9e50c2809d9ca581931fc8946d8d5aa0c8c35aae9ac471342fe4a88e",
+          "bytes": 1537,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+          "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd",
+          "bytes": 1482,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+          "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+          "bytes": 1527,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/BUILD_LICENSES/zlib.txt",
+          "sha256": "02421fcfbfb1d656ef0b6ff4cd3c39f2946f08c3219fa42db482add7ce1f53ea",
+          "bytes": 1328,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/BSD-3-Clause.txt",
+          "sha256": "a6d11f0694c0137e9b02924b9d33a159f6c72f220fa4655bb2e1ea3654377d39",
+          "bytes": 1459,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/pypdfium2/pypdfium2-5.15.2.dist-info/licenses/LICENSES/CC-BY-4.0.txt",
+          "sha256": "419896aea50c15d6e40c5b4baf4bd346f78223b9a354c7357ad00262afdc08ec",
+          "bytes": 14527,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "locked_wheel_sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+      "declared_license_expression": null,
+      "declared_license": "MIT License",
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "beautifulsoup4-4.15.0.dist-info/licenses/AUTHORS",
+          "retained": "docs/licenses/runtime-2026-12-05/beautifulsoup4/beautifulsoup4-4.15.0.dist-info/licenses/AUTHORS",
+          "sha256": "b989238918e1fdac1e46717cb405b63e92497a272413af0d989c1df6c8abcb6f",
+          "bytes": 2201,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "beautifulsoup4-4.15.0.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/beautifulsoup4/beautifulsoup4-4.15.0.dist-info/licenses/LICENSE",
+          "sha256": "55b4d8d4b1e5bc86d10efac91b74c87bcb77526b0f5b9edaf8b9cd2adc7397b2",
+          "bytes": 1441,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "locked_wheel_sha256": "3d31298449090ab8d47b7b1b2a555ff73cac7ed438a08b7ac160980c7ebed649",
+      "declared_license_expression": null,
+      "declared_license": "MIT",
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/charset-normalizer/charset_normalizer-3.5.2.dist-info/licenses/LICENSE",
+          "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+          "bytes": 1071,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "img2table",
+      "version": "2.0.0",
+      "locked_wheel_sha256": "d8db3f0704448a8d6b4bbfb859454fe11b334c121c9845abdc525ef750335793",
+      "declared_license_expression": "MIT",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "img2table-2.0.0.dist-info/licenses/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/img2table/img2table-2.0.0.dist-info/licenses/LICENSE.txt",
+          "sha256": "b6962196500289b249711d3a1eb5ea33c79885d14cfe8ef52988b79ca91ece66",
+          "bytes": 1070,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "locked_wheel_sha256": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+      "declared_license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+          "sha256": "8c3433f4b8b93e30a2b54a376ef8d0576a3e1e8d14b14eb288da0a75e0c99627",
+          "bytes": 45809,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "bytes": 1018,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+          "bytes": 690,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+          "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+          "bytes": 20785,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+          "bytes": 1414,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+          "bytes": 1514,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+          "bytes": 1543,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+          "bytes": 1498,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+          "bytes": 2266,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "bytes": 1593,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+          "bytes": 3511,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+          "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+          "bytes": 2745,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+          "bytes": 2926,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+          "bytes": 1154,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+          "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+          "bytes": 1509,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+          "bytes": 1226,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+          "bytes": 332,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy/_core/include/numpy/random/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy/_core/include/numpy/random/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "bytes": 1018,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        },
+        {
+          "wheel_member": "numpy/ma/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "bytes": 1593,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "numpy/random/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/numpy/numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+          "bytes": 3511,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": false
+        }
+      ]
+    },
+    {
+      "name": "opencv-contrib-python",
+      "version": "5.1.0.95",
+      "locked_wheel_sha256": "7f116724aca4bf599bd1ae0bae0a7ae25c2d0f2ae3c54c3d13da08d045e513a5",
+      "declared_license_expression": null,
+      "declared_license": "Apache 2.0",
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "cv2/LICENSE-3RD-PARTY.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/opencv-contrib-python/cv2/LICENSE-3RD-PARTY.txt",
+          "sha256": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+          "bytes": 181105,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "cv2/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/opencv-contrib-python/cv2/LICENSE.txt",
+          "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c",
+          "bytes": 1070,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "opencv_contrib_python-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/opencv-contrib-python/opencv_contrib_python-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+          "sha256": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+          "bytes": 181105,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        },
+        {
+          "wheel_member": "opencv_contrib_python-5.1.0.95.dist-info/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/opencv-contrib-python/opencv_contrib_python-5.1.0.95.dist-info/LICENSE.txt",
+          "sha256": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c",
+          "bytes": 1070,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "reportlab",
+      "version": "4.4.9",
+      "locked_wheel_sha256": "68e2d103ae8041a37714e8896ec9b79a1c1e911d68c3bd2ea17546568cf17bfd",
+      "declared_license_expression": null,
+      "declared_license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "reportlab-4.4.9.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/reportlab/reportlab-4.4.9.dist-info/licenses/LICENSE",
+          "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138",
+          "bytes": 1707,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.1.2",
+      "locked_wheel_sha256": "96b4115212a3abee1f572d62da706cca090b088cb5effa278db5702122e63a2c",
+      "declared_license_expression": "MIT",
+      "declared_license": null,
+      "declared_license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "notices": [
+        {
+          "wheel_member": "soupsieve-4.1.2.dist-info/licenses/LICENSE.md",
+          "retained": "docs/licenses/runtime-2026-12-05/soupsieve/soupsieve-4.1.2.dist-info/licenses/LICENSE.md",
+          "sha256": "76a0acdb98c3a63681e20b6f096699ef8cad5fb35d56eef8387e0fa71d797a9a",
+          "bytes": 1096,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "locked_wheel_sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "declared_license_expression": "PSF-2.0",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "retained": "docs/licenses/runtime-2026-12-05/typing-extensions/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "bytes": 13936,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    },
+    {
+      "name": "xlsxwriter",
+      "version": "3.3.1",
+      "locked_wheel_sha256": "8e2c89e59d733fe59e112317218c64fbbc276d90a8c144ebd6f7fa15e7ab184a",
+      "declared_license_expression": "BSD-2-Clause",
+      "declared_license": null,
+      "declared_license_classifiers": [],
+      "notices": [
+        {
+          "wheel_member": "xlsxwriter-3.3.1.dist-info/licenses/LICENSE.txt",
+          "retained": "docs/licenses/runtime-2026-12-05/xlsxwriter/xlsxwriter-3.3.1.dist-info/licenses/LICENSE.txt",
+          "sha256": "79cd3a88b65ecd9996f4bbfb7f3adf0a75df366aa1d3bbb7fe150b9e43d5b4c7",
+          "bytes": 1349,
+          "installed_record_verified": true,
+          "same_bytes_in_previous_notice_bundle": true
+        }
+      ]
+    }
+  ],
+  "supplemental_notice_sha256": {
+    "docs/implementation/third-party/ocr/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "docs/implementation/third-party/ocr/libtesseract5-copyright": "2442a6ad56b34fc1e0ec4b13509e22d4e428c856e488b2a709456ce4e9f0ab4e",
+    "docs/implementation/third-party/ocr/liblept5-copyright": "cff4f0cb5db14528a8b84f4a3389012d5c6e0f5a75a882509367b2147c05a83e",
+    "docs/implementation/third-party/fonts/DejaVu-copyright": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+    "tests/fixtures/NOTICE-split-glyph-invoice.txt": "0628d4cf7d91d0b6e2fc1f0eff577948147e57e7d0f539f18e1267722651bd8e",
+    "docs/evaluation/v1/upstream/fatiboams--business-document-templates/LICENSE": "6a3ba14a210f3906e965664f3bf87ec592875aee26da7c53b27f876037112126",
+    "docs/evaluation/v1/upstream/kleogeos--freelance-invoice-cli/LICENSE": "5b8e51fa9562eea2bca87af83ada4ee053dc5d8bd46b3c244e8a29abf89f5890"
+  },
+  "packages_installed_or_changed": false,
+  "live_provider_calls": 0,
+  "vulnerability_review_performed": false,
+  "qualification": "Package versions and selected notice bytes match installed wheel RECORD entries. This inventory does not itself establish security advisory status, full legal compliance or release acceptance."
+}

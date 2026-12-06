@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }} · BiDoc{% endblock %}
+{% block content %}
+<div class="page-heading collection-heading-hero"><div><p class="eyebrow">Your workspace</p><h1>{{ page_title }}</h1><p>A little less paperwork. A clearer view of your invoices and receipts.</p></div>{% include 'components/paper_stack.html' %}<a href="#upload" class="primary-button">{% include 'components/icon.html' with name='plus' only %}Add document</a></div>
+<section class="stats-grid" aria-label="Workspace overview">
+  <a class="stat-card" href="{% url 'documents:list' %}"><span class="stat-icon">{% include 'components/icon.html' with name='files' only %}</span><div><strong>{{ stats.total }}</strong><span class="stat-label">Documents</span></div></a>
+  <a class="stat-card" href="{% url 'documents:list' %}?state=drafts"><span class="stat-icon">{% include 'components/icon.html' with name='file' only %}</span><div><strong>{{ stats.drafts }}</strong><span class="stat-label">Drafts to review</span></div></a>
+  <a class="stat-card" href="{% url 'documents:list' %}?state=processing"><span class="stat-icon">{% include 'components/icon.html' with name='clock' only %}</span><div><strong>{{ stats.processing }}</strong><span class="stat-label">Processing</span></div></a>
+</section>
+<section class="upload-card" id="upload" aria-labelledby="upload-heading">
+  <div class="section-heading"><div><h2 id="upload-heading">Add a document</h2><p>Upload a printed invoice or receipt. BiDoc will read the text for you.</p></div><span class="small-badge">Printed English</span></div>
+  <form method="post" enctype="multipart/form-data" action="{% url 'documents:upload' %}" data-upload-form>
+    {% csrf_token %}
+    {% if upload_form.errors %}<div class="form-error" role="alert">{{ upload_form.non_field_errors }}{{ upload_form.source.errors }}</div>{% endif %}
+    <label class="dropzone" data-dropzone for="{{ upload_form.source.id_for_label }}">
+      <span class="upload-symbol" aria-hidden="true">{% include 'components/icon.html' with name='upload' only %}</span>
+      <strong>Drop your invoice or receipt here</strong><span>or <span class="choose-link">choose a file</span> from your computer</span>
+      <span id="upload-help">PNG, JPEG or single-page PDF · up to 10 MiB</span>
+      {{ upload_form.source }}<span class="file-selection" data-file-description role="status" aria-live="polite"></span>
+    </label>
+    <div data-upload-error class="form-error" role="alert" hidden></div>
+    <div class="upload-actions"><p>{% include 'components/icon.html' with name='shield' only %}Only you can access your documents.</p><button type="submit" class="primary-button">{% include 'components/icon.html' with name='upload' only %}<span data-upload-label>Upload document</span></button></div>
+  </form>
+</section>
+<section aria-labelledby="collection-heading">
+  <div class="collection-heading"><h2 id="collection-heading">{% if state_filter %}{{ page_title }}{% else %}Your documents{% endif %}<span class="count-label">{{ page_obj.paginator.count }}</span></h2><form class="search-form" method="get" role="search">{% include 'components/icon.html' with name='search' only %}<label class="file-input" for="document-search">Search document filenames</label><input id="document-search" name="q" type="search" value="{{ search_query }}" maxlength="120" placeholder="Search documents…"><input type="hidden" name="state" value="{{ state_filter }}"><button type="submit">Search</button></form></div>
+  {% if page_obj.object_list %}
+  <form method="post" action="{% url 'documents:export-preview' %}" class="export-selection">{% csrf_token %}
+  <div class="export-selection-heading"><p>Select documents on this page to preview a reviewed CSV bundle.</p><button class="secondary-button" type="submit">{% include 'components/icon.html' with name='download' only %}Preview CSV export</button></div>
+  <ul class="document-list" aria-label="Documents">
+    {% for document in page_obj %}
+    <li>{% if document.lifecycle == 'ACTIVE' %}<label class="export-select"><input type="checkbox" name="documents" value="{{ document.id }}" aria-label="Select {{ document.original_filename }} for export"></label>{% endif %}<div class="document-identity"><span class="document-symbol">{% include 'components/icon.html' with name='file' only %}</span><div><strong>{% if document.lifecycle == 'ACTIVE' %}<a href="{% url 'documents:detail' document.id %}">{{ document.original_filename }}</a>{% else %}{{ document.original_filename }}{% endif %}</strong><span class="muted">{{ document.created_at|date:"j M Y, H:i" }}{% if document.reviewed_revision_id and document.reviewed_revision_id == document.current_revision_id %} · Reviewed{% elif document.current_revision_id %} · Draft saved{% endif %}</span></div></div><div class="document-state"><span class="status {% if document.latest_status == 'FAILED' %}failed{% elif document.latest_status == 'QUEUED' or document.latest_status == 'RUNNING' %}processing{% endif %}">{% if document.lifecycle == 'DELETING' %}Deleting · access revoked{% elif document.pending_duplicate %}Possible duplicate{% elif document.reviewed_revision_id and document.reviewed_revision_id == document.current_revision_id %}Reviewed{% else %}{% with attempt=document.attempts.all.0 %}{% if attempt.status == 'SUCCEEDED' %}{% include 'components/icon.html' with name='check' only %}{% elif attempt.status == 'FAILED' %}{% include 'components/icon.html' with name='alert' only %}{% else %}{% include 'components/icon.html' with name='clock' only %}{% endif %}{{ attempt.display_status|default:"Awaiting source" }}{% endwith %}{% endif %}</span>{% if document.lifecycle == 'ACTIVE' %}<div class="document-row-actions"><a class="document-open" href="{% url 'documents:detail' document.id %}" aria-label="Open {{ document.original_filename }}">{% include 'components/icon.html' with name='arrow-right' only %}</a><a class="document-delete" href="{% url 'documents:delete' document.id %}" aria-label="Delete {{ document.original_filename }}">{% include 'components/icon.html' with name='trash' only %}<span>Delete</span></a></div>{% endif %}</div></li>
+    {% endfor %}
+  </ul>
+  </form>
+  {% if page_obj.has_other_pages %}<nav class="pagination" aria-label="Document pages">{% if page_obj.has_previous %}<a href="?{{ pagination_query }}&amp;page={{ page_obj.previous_page_number }}">Previous</a>{% endif %}<span>Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}</span>{% if page_obj.has_next %}<a href="?{{ pagination_query }}&amp;page={{ page_obj.next_page_number }}">Next</a>{% endif %}</nav>{% endif %}
+  {% else %}
+  <div class="empty-state"><span class="empty-symbol">{% include 'components/icon.html' with name='files' only %}</span>{% if search_query or state_filter %}<h2>No matching documents</h2><p>Try another search or <a href="{% url 'documents:list' %}">view all documents</a>.</p>{% else %}<p class="eyebrow">Ready when you are</p><h2>No documents yet</h2><p>Add your first invoice or receipt above. Its original page and extracted text will appear here.</p>{% endif %}</div>
+  {% endif %}
+</section>
+{% endblock %}

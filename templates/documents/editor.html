@@ -1,0 +1,47 @@
+<details id="recognition-fields-view" class="record-editor" {% if correction_form.is_bound %}open{% endif %}>
+  <summary>Edit financial record</summary>
+  <form method="post" action="{% url 'documents:save' document.id %}" data-correction-form {% if correction_form.is_bound %}data-unsaved{% endif %}>
+    {% csrf_token %}{% for hidden in correction_form.hidden_fields %}{{ hidden }}{{ hidden.errors }}{% endfor %}
+    {{ correction_form.non_field_errors }}
+    <h3>Correct the working data</h3><p class="field-help">Saving creates a new draft. It does not change the original receipt or its reconstruction. Unresolved entries can stay in a draft.</p>
+    <p class="unsaved-note" data-unsaved-status role="status" hidden>Unsaved changes. Save before marking reviewed or making other decisions.</p>
+    {% if not editing_allowed %}<p class="form-error">Processing or another change prevents saving now. Your submitted values remain below for comparison.</p>{% endif %}
+    <fieldset {% if not editing_allowed %}disabled{% endif %}>
+      <legend>Header fields</legend><div class="editor-grid">
+        {% include 'components/review_field.html' with field=correction_form.supplier only %}
+        {% include 'components/review_field.html' with field=correction_form.document_number only %}
+        {% include 'components/review_field.html' with field=correction_form.document_kind only %}
+        {% include 'components/review_field.html' with field=correction_form.document_date only %}
+        {% include 'components/review_field.html' with field=correction_form.confirmed_date only %}
+        {% include 'components/review_field.html' with field=correction_form.currency only %}
+        {% include 'components/review_field.html' with field=correction_form.subtotal only %}
+        {% include 'components/review_field.html' with field=correction_form.tax only %}
+        {% include 'components/review_field.html' with field=correction_form.total only %}
+        {% include 'components/review_field.html' with field=correction_form.tax_presentation only %}
+      </div>
+      <h3>Line items</h3><p class="field-help">Up to ten single-line items. Leave the unused blank row empty. Removed items remain in earlier drafts.</p>
+      {{ row_formset.management_form }}{{ row_formset.non_form_errors }}
+      <div data-row-editor>{% for row_form in row_formset %}<fieldset class="editable-row" data-edit-row><legend>Line item {{ forloop.counter }}</legend>{{ row_form.id }}{{ row_form.id.errors }}{{ row_form.non_field_errors }}
+        {% for field in row_form.visible_fields %}{% include 'components/review_field.html' with field=field only %}{% endfor %}
+        <button type="button" class="text-button" data-remove-row aria-label="Remove line item {{ forloop.counter }}">Remove item</button>
+      </fieldset>{% endfor %}</div>
+      <template data-empty-row><fieldset class="editable-row" data-edit-row><legend>New line item</legend>{{ row_formset.empty_form.id }}{% for field in row_formset.empty_form.visible_fields %}{% include 'components/review_field.html' with field=field only %}{% endfor %}<button type="button" class="text-button" data-remove-row>Remove item</button></fieldset></template>
+      <button type="button" class="secondary-button" data-add-row>Add line item</button>
+      {% include 'components/review_field.html' with field=correction_form.row_status only %}
+      {% include 'components/review_field.html' with field=correction_form.row_reason only %}
+      {% include 'components/review_field.html' with field=correction_form.rows_confirmed only %}
+      <h3>Source confirmations</h3>
+      {% include 'components/review_field.html' with field=correction_form.date_confirmed only %}
+      {% include 'components/review_field.html' with field=correction_form.date_reason only %}
+      {% include 'components/review_field.html' with field=correction_form.currency_confirmed only %}
+      {% include 'components/review_field.html' with field=correction_form.currency_reason only %}
+      {% include 'components/review_field.html' with field=correction_form.tax_confirmed only %}
+      {% include 'components/review_field.html' with field=correction_form.tax_reason only %}
+      {% include 'components/review_field.html' with field=correction_form.adjustments_present only %}
+      {% include 'components/review_field.html' with field=correction_form.optional_absences_confirmed only %}
+      {% include 'components/review_field.html' with field=correction_form.absence_reason only %}
+      {% include 'components/review_field.html' with field=correction_form.notes only %}
+      <div class="editor-save"><button type="submit" class="primary-button">Save draft</button><span class="field-help">Review approval is a separate action.</span></div>
+    </fieldset>
+  </form>
+</details>

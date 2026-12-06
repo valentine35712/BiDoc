@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block title %}Export needs attention · BiDoc{% endblock %}
+{% block content %}<p class="eyebrow">CSV export</p><h1>Export needs attention</h1><p class="form-error" role="alert">{{ error }}</p><a class="secondary-button" href="{% url 'documents:list' %}">Return to documents</a><a class="back-link" href="{% url 'documents:exports' %}">Saved exports</a>{% endblock %}
